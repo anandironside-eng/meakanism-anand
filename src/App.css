@@ -1,0 +1,43 @@
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  /* background-color: dodgerblue; */
+  padding: 10px;
+  width: 50%;
+  margin: auto;
+}
+.container > div {
+  background-color: #f1f1f1;
+  /* border: 1px solid black; */
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+.hoverOnHidden:hover {
+  background-color: #cac6c6;
+  color: #cac6c6 !important;
+}
+.hoverOnVisible:hover {
+  background-color: #cac6c6;
+}
+.hidden {
+  color: #f1f1f1 !important;
+}
+.btn-wrapper {
+  display: flex;
+  justify-content: end;
+  width: 50%;
+  margin: auto;
+}
+.btn-wrapper .clear-btn {
+  padding: 11px 28px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 5px;
+}
